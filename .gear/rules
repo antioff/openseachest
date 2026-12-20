@@ -1,0 +1,8 @@
+# Правила gear для openseachest (AltLinux).
+# Исходники лежат в каталоге openSeaChest/ как есть из архива upstream
+# SourceCode_With_Submodules.tar.xz (релиз на GitHub, вместе с подмодулями
+# opensea-common, opensea-transport, opensea-operations, opensea-jsonformat,
+# wingetopt); gear упаковывает их в openseachest-<версия>.tar (Source0).
+# Каталог обновляет ./update-sources.sh.
+spec: openseachest.spec
+tar: openSeaChest name=@name@-@version@

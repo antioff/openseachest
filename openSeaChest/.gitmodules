@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: MPL-2.0
+[submodule "opensea-common"]
+	path = subprojects/opensea-common
+	url = https://github.com/Seagate/opensea-common.git
+[submodule "opensea-transport"]
+	path = subprojects/opensea-transport
+	url = https://github.com/Seagate/opensea-transport.git
+[submodule "opensea-operations"]
+	path = subprojects/opensea-operations
+	url = https://github.com/Seagate/opensea-operations.git
+[submodule "wingetopt"]
+	path = subprojects/wingetopt
+	url = https://github.com/Seagate/wingetopt.git
+[submodule "subprojects/opensea-jsonformat"]
+	path = subprojects/opensea-jsonformat
+	url = https://github.com/Seagate/opensea-jsonformat.git
